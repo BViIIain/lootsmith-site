@@ -1,4 +1,4 @@
-// Anoint recipes, fetched by Lootsmith on 2026-12-21. Row: [notable, [emotion, emotion, emotion] in order, stat lines, instill-only, poe2db page]
+// Anoint recipes, fetched by Lootsmith on 2026-12-22. Row: [notable, [emotion, emotion, emotion] in order, stat lines, instill-only, poe2db page]
 window.ANOINTS = {"emotions":["Diluted Liquid Ire","Diluted Liquid Guilt","Diluted Liquid Greed","Liquid Paranoia","Liquid Envy","Liquid Disgust","Liquid Despair","Concentrated Liquid Fear","Concentrated Liquid Suffering","Concentrated Liquid Isolation","Potent Liquid Melancholy","Potent Liquid Ferocity","Potent Liquid Contempt"],"rows":[["A Debt to Darkness",[2,1,8],
 ["+5 to Maximum Darkness","20% increased Shade duration"],0,"A_Debt_to_Darkness"],
 ["A Thirst for More",[6,2,3],
