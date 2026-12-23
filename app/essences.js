@@ -1,4 +1,4 @@
-// What each essence adds, fetched by Lootsmith on 2026-12-22. Row: [essence, what it does, [[gear, effect], ...]]
+// What each essence adds, fetched by Lootsmith on 2026-12-23. Row: [essence, what it does, [[gear, effect], ...]]
 window.ESSENCES = [["Essence of Abrasion","Upgrades a Magic item to a Rare item, adding a guaranteed modifier",[["One Handed Melee Weapon or Bow","Adds (10–15) to (18–26) Physical Damage"],
 ["Two Handed Melee Weapon, Trap or Crossbow","Adds (13–20) to (23–34) Physical Damage"]]],
 ["Essence of Alacrity","Upgrades a Magic item to a Rare item, adding a guaranteed modifier",[["Focus or Wand","(16–18)% increased Cast Speed"],
