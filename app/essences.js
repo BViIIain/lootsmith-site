@@ -1,4 +1,4 @@
-// What each essence adds, fetched by Lootsmith on 2026-12-24. Row: [essence, what it does, [[gear, effect], ...]]
+// What each essence adds, fetched by Lootsmith on 2026-12-26. Row: [essence, what it does, [[gear, effect], ...]]
 window.ESSENCES = [["Bloodbound Essence","Removes a random modifier and augments a Rare Martial Weapon with a new guaranteed modifier",[["Martial Weapon","Critical Hits with this weapon inflicts Corrupted Blood onHit equal to (21–27)% of Damage Dealt"]]],
 ["Essence of Abrasion","Upgrades a Magic item to a Rare item, adding a guaranteed modifier",[["One Handed Melee Weapon or Bow","Adds (10–15) to (18–26) Physical Damage"],
 ["Two Handed Melee Weapon, Trap or Crossbow","Adds (13–20) to (23–34) Physical Damage"]]],
